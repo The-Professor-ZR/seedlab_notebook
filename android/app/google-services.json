@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404228294169",
+    "project_id": "seedlab-notebook",
+    "storage_bucket": "seedlab-notebook.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404228294169:android:2597d83129716ce1b70c88",
+        "android_client_info": {
+          "package_name": "com.example.seedlab_notebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMaMiP11tTkpXyoidSw7Lgem4TfYivifQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
