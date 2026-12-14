@@ -11,22 +11,7 @@
 <nav class="toc" aria-label="Contents">
   <div class="brand">
     <span class="logo"><svg viewBox="0 0 24 24"><path d="M6.05,8.05c-2.73,2.73 -2.73,7.15 -0.02,9.88 1.47,-3.4 4.09,-6.24 7.36,-7.93 -2.77,2.34 -4.71,5.61 -5.39,9.32 2.6,1.23 5.8,0.78 7.95,-1.37C19.1,14.9 20,3 20,3S8.78,2.7 6.05,8.05z"/></svg></span>
-    SeedLab Notebook
-  </div>
-  <ul>
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#features">Features</a></li>
-    <li><a href="#screens">Screens</a></li>
-    <li><a href="#stack">Tech stack</a></li>
-    <li><a href="#architecture">Architecture</a></li>
-    <li><a href="#data">Data model</a></li>
-    <li><a href="#rules">Business rules</a></li>
-    <li><a href="#calc">Calculations</a></li>
-    <li><a href="#offline">Offline and sync</a></li>
-    <li><a href="#build">Build an APK</a></li>
-    <li><a href="#troubleshooting">Troubleshooting</a></li>
-    <li><a href="#author">Author</a></li>
-  </ul>
+  
 </nav>
 
 <main>
