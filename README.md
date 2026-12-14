@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<h1><b>SeedLab Notebook – README</h1></b>
 </head>
 <body>
 <div class="layout">
@@ -16,18 +15,6 @@
 
 <main>
 
-<header class="hero">
-  <h1>SeedLab Notebook</h1>
-  <p class="lead">A phone notebook for testing seeds. Save a batch, run a germination experiment, record counts on each counting day, and compare batches of the same plant fairly.</p>
-  <div class="badges">
-    <span class="badge">Flutter</span>
-    <span class="badge">Android</span>
-    <span class="badge">BLoC</span>
-    <span class="badge">Firebase</span>
-    <span class="badge">Works offline</span>
-    <span class="badge">Version 1.0.0</span>
-  </div>
-</header>
 
 <section id="overview">
   <h2>Overview</h2>
