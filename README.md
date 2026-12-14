@@ -4,71 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SeedLab Notebook – README</title>
-<style>
-:root{
-  --green:#2E6B3F; --green-soft:#E6F0E8; --bg:#F6F4F0; --card:#FFFFFF;
-  --text:#1F2A24; --muted:#5E6A63; --line:#E0DDD5; --code-bg:#F0EDE6;
-  --amber:#F9A825; --amber-soft:#FFF4D6; --red:#C62828; --blue:#1565C0;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --green:#6DB483; --green-soft:#1F3326; --bg:#151A17; --card:#1C2320;
-    --text:#E7ECE8; --muted:#9AA6A0; --line:#2C3631; --code-bg:#222B27;
-    --amber-soft:#3A3115; --red:#EF7C7C; --blue:#7DB2F0;
-  }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--text);
-  font:16px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-a{color:var(--green)}
-.layout{display:grid;grid-template-columns:250px minmax(0,1fr);max-width:1180px;margin:0 auto}
-nav.toc{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:32px 20px 32px 24px;border-right:1px solid var(--line)}
-nav.toc .brand{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:20px}
-nav.toc .logo{width:34px;height:34px;border-radius:9px;background:var(--green);display:grid;place-items:center}
-nav.toc .logo svg{width:20px;height:20px;fill:#fff}
-nav.toc ul{list-style:none;margin:0;padding:0}
-nav.toc li a{display:block;padding:5px 10px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14.5px}
-nav.toc li a:hover,nav.toc li a:focus-visible{background:var(--green-soft);color:var(--green);outline:none}
-main{padding:48px 40px 96px;min-width:0}
-header.hero{margin-bottom:44px}
-header.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.5px}
-header.hero p.lead{font-size:19px;color:var(--muted);max-width:60ch;margin:0 0 20px}
-.badges{display:flex;flex-wrap:wrap;gap:8px}
-.badge{padding:4px 12px;border-radius:999px;background:var(--green-soft);color:var(--green);font-size:13.5px;font-weight:600}
-section{margin-top:56px}
-h2{font-size:27px;margin:0 0 14px;letter-spacing:-.2px;padding-bottom:8px;border-bottom:2px solid var(--green-soft)}
-h3{font-size:19px;margin:28px 0 8px}
-p{margin:0 0 14px;max-width:75ch}
-ul,ol{padding-left:22px;margin:0 0 16px;max-width:75ch}
-li{margin:4px 0}
-code{background:var(--code-bg);padding:2px 6px;border-radius:5px;font:13.5px Consolas,"SFMono-Regular",Menlo,monospace}
-pre{background:var(--code-bg);padding:16px 18px;border-radius:12px;overflow-x:auto;margin:0 0 18px;border:1px solid var(--line)}
-pre code{background:none;padding:0;font-size:13.5px;line-height:1.55}
-.table-wrap{overflow-x:auto;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--green-soft);color:var(--green);font-weight:700;white-space:nowrap}
-tr:last-child td{border-bottom:none}
-.note{border-left:4px solid var(--amber);background:var(--amber-soft);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 18px;max-width:75ch}
-.note.info{border-color:var(--green);background:var(--green-soft)}
-.note p:last-child{margin:0}
-.swatches{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
-.sw{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13.5px}
-.sw i{width:22px;height:22px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.1)}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 18px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-.box h4{margin:0 0 8px;font-size:16px}
-.box ul{margin:0;padding-left:18px}
-footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
-@media (max-width:860px){
-  .layout{grid-template-columns:1fr}
-  nav.toc{position:static;height:auto;border-right:none;border-bottom:1px solid var(--line);padding:20px}
-  nav.toc ul{display:flex;flex-wrap:wrap;gap:4px}
-  main{padding:32px 20px 72px}
-}
-@media print{nav.toc{display:none}.layout{display:block}}
-</style>
 </head>
 <body>
 <div class="layout">
@@ -364,8 +299,6 @@ flutter build apk --release</code></pre>
   <h2>Author</h2>
   <p><strong>Zakirullah</strong><br>Advanced Flutter Internship, Cyphernex<br>Project: SeedLab Notebook, Seed Testing and Germination Notebook App</p>
 </section>
-
-<footer>SeedLab Notebook 1.0.0. Test results shown in the app are recorded test results, not a promise about field results.</footer>
 
 </main>
 </div>
