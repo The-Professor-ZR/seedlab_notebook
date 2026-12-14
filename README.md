@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<h1>SeedLab Notebook – README</h1>
+<h1><b>SeedLab Notebook – README</h1></b>
 </head>
 <body>
 <div class="layout">
