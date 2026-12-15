@@ -37,7 +37,6 @@ dependencies:
   firebase_core:
   firebase_auth:
   cloud_firestore:
-  firebase_storage:        # or cloudinary_public, pending Q5
   flutter_bloc:
   go_router:
   dio:
@@ -62,7 +61,6 @@ dev_dependencies:
   flutter_launcher_icons: ^0.14.0
   bloc_test:
   mocktail:
-  flutter_lints:
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
   # activated in the `analysis_options.yaml` file located at the root of your
@@ -116,7 +114,7 @@ flutter_native_splash:
   image: assets/images/splash_logo.png
 
   android: true
-  ios: false
+  ios: true
   web: false
 
   android_12:
