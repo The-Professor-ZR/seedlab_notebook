@@ -4,9 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:seedlab_notebook/presentation/screens/library/widgets/avatar_button.dart';
 import 'package:seedlab_notebook/presentation/screens/library/widgets/library_header.dart';
 import 'package:seedlab_notebook/presentation/screens/library/widgets/search_field.dart';
-
 import '../../../app/app_router.dart';
-import '../../../app/theme/app_colors.dart';
 import '../../../core/constants/strings.dart';
 import '../../../data/reoistory/batch_repo.dart';
 import '../../../logic/batch/batch_bloc.dart';
@@ -41,14 +39,16 @@ class _LibraryView extends StatelessWidget {
       appBar: AppBar(
         title: Row(
           children: [
-            Container(
-              width: 32,
-              height: 32,
-              decoration: BoxDecoration(
-                color: AppColors.primaryLight,
-                borderRadius: BorderRadius.circular(8),
+                        ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: Image.asset(
+                'assets/images/app_icon.png',
+                width: 32,
+                height: 32,
+                fit: BoxFit.cover,
+                cacheWidth: 96,
+                semanticLabel: 'SeedLab Notebook logo',
               ),
-              child: const Icon(Icons.eco, size: 20, color: AppColors.primary),
             ),
             const SizedBox(width: 10),
             const Text('Seed Library'),
