@@ -79,7 +79,10 @@ class _OnboardingViewState extends State<_OnboardingView> {
   Widget build(BuildContext context) {
     return BlocConsumer<OnboardingBloc, OnboardingState>(
       listenWhen: (a, b) => !a.completed && b.completed,
-      listener: (context, state) => context.go(AppRoutes.login),
+      listener: (context, state) {
+        onboardingSeenAtStart = true;
+        context.go(AppRoutes.login);
+      },
       builder: (context, state) {
         return Scaffold(
           backgroundColor: AppColors.primaryLight,
