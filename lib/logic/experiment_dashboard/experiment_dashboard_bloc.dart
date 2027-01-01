@@ -57,7 +57,10 @@ class ExperimentDashboardBloc
           onData: (list) => _compose(
             state.copyWith(observations: list, observationsReady: true),
           ),
-          onError: (_, __) => state,
+           onError: (e, _) => state.copyWith(
+            status: ExperimentDashboardStatus.failure,
+            message: ErrorMapper.map(e).message,
+          ),
         ),
       ]);
     } on Failure catch (f) {
