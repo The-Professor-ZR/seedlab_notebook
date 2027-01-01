@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-
-import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_text_styles.dart';
 
 class AuthHeader extends StatelessWidget {
@@ -15,14 +13,16 @@ class AuthHeader extends StatelessWidget {
       children: [
         Row(
           children: [
-            Container(
-              width: 44,
-              height: 44,
-              decoration: BoxDecoration(
-                color: AppColors.primary,
-                borderRadius: BorderRadius.circular(12),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(12),
+              child: Image.asset(
+                'assets/images/app_icon.png',
+                width: 44,
+                height: 44,
+                fit: BoxFit.cover,
+                cacheWidth: 132,
+                semanticLabel: 'SeedLab Notebook logo',
               ),
-              child: const Icon(Icons.eco, color: Colors.white),
             ),
             const SizedBox(width: 12),
             Column(
